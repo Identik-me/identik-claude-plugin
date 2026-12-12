@@ -6,33 +6,14 @@ Consulte documentos, prepare borradores desde plantillas y obtenga PDFs firmados
 
 El plugin incluye un conector MCP con OAuth y una skill para organizar el trabajo. **Cada persona autoriza su firma en Identik**: el asistente no firma por los destinatarios. Enviar documentos o recordatorios requiere revisar y confirmar la acción.
 
-## Instalación
+## Disponibilidad
 
-### Claude Code
-
-Instale desde el repositorio de Identik:
-
-```sh
-claude plugin marketplace add Identik-me/identik-claude-plugin
-claude plugin install identik@identik
-```
-
-Reinicie la sesión. Abra `/mcp`, seleccione el servidor de Identik y complete la autenticación en el navegador. Puede iniciar la guía con `/identik:documentos`.
-
-### Claude web y Cowork
-
-La inclusión en el directorio de Anthropic requiere su revisión; no se afirma que esta versión esté aprobada o publicada allí. Mientras tanto, puede agregar el **conector personalizado** desde Configuración → Conectores, con esta URL:
-
-```text
-https://claude-connect.identik.me/mcp
-```
-
-El conector personalizado habilita las herramientas. La skill se distribuye con el plugin y no se instala por agregar solamente la URL del MCP.
+El plugin espera la revisión del directorio de plugins de Anthropic; esta versión no está publicada allí todavía. El conector de Identik también puede agregarse como conector personalizado en la configuración de conectores de Claude.
 
 ## Vincular una cuenta
 
 1. Necesita una cuenta de Identik y permiso para administrar el equipo. En Configuración del equipo → API Tokens, cree un token dedicado a esta conexión.
-2. Inicie la conexión desde Claude. En la página de **Identik**, ingrese el token de Firma Digital, el de Firma Electrónica o ambos; deje vacío el que no utilice.
+2. Conecte Identik desde Claude. En la página de **Identik**, ingrese el token de Firma Digital, el de Firma Electrónica o ambos; deje vacío el que no utilice.
 3. Revise los permisos y seleccione **Vincular cuentas**. Puede autorizar sólo consultas o agregar preparación de borradores y envíos.
 
 No comparta tokens, contraseñas, DNI/CUIL, PIN, códigos de firma ni material biométrico en el chat. La identidad se completa en Identik. Los tokens de ambas plataformas son independientes.
@@ -63,7 +44,7 @@ El MCP no recibe PDFs, no configura biometría y no completa identificadores gub
 
 El conector procesa los parámetros necesarios para la operación y devuelve una selección de resultados a Claude. Los tokens de equipo se conservan cifrados durante la autorización. El conector no conserva copias persistentes de PDFs ni registra cuerpos de solicitudes o resultados. Anthropic procesa lo recibido según las condiciones y controles de su cuenta.
 
-Los access tokens duran una hora y la autorización hasta 30 días. Puede desconectar el conector en Claude y revocar el token dedicado en Identik. Desinstalar el plugin no revoca por sí solo la autorización ni elimina los documentos almacenados en su plataforma.
+Los access tokens duran una hora y la autorización hasta 30 días. Puede desconectar el conector en Claude y revocar el token dedicado en Identik. Quitar el plugin no revoca por sí solo la autorización ni elimina los documentos almacenados en su plataforma.
 
 [Política de privacidad](https://claude-connect.identik.me/privacy) · [Condiciones](https://claude-connect.identik.me/terms) · [Ayuda](https://claude-connect.identik.me/support)
 
