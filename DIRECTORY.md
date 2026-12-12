@@ -8,19 +8,21 @@ ni publicación en el directorio de Anthropic.
 - Nombre: Identik.
 - Repositorio: https://github.com/Identik-me/identik-claude-plugin
 - Ruta del plugin: raíz; dejar vacía.
-- Rama: `main`. Versión actual: `1.0.2`.
+- Rama: `main`. Versión actual: `1.0.3`.
 - Categoría sugerida: productividad / gestión de documentos.
 - Contacto: contacto@identik.me.
 - Descripción: `.claude-plugin/plugin.json`.
-- Documentación, soporte, privacidad, condiciones e icono: manifiesto y README.
+- Privacidad: `privacyPolicyUrl` en el manifiesto. Documentación, soporte, condiciones y logo: README.
 - Ejemplos comprobables: sección Ejemplos del README.
 
-La versión 1.0.2 vuelve a declarar en el manifiesto los campos de listado documentados
-(`icon`, `documentationUrl`, `supportUrl`, `privacyPolicyUrl`, `termsOfServiceUrl`) y el
-icono PNG. La 1.0.1 los había quitado porque el portal los marcaba como desconocidos; el
-validador actual de Claude Code (2.1.307, «un subconjunto de lo que corre el directorio»)
-los acepta en modo estricto sin notas. Si el portal vuelve a marcarlos, revertir sólo esos
-campos. La confirmación del resultado del portal requiere revalidar el nuevo commit.
+La versión 1.0.3 vuelve a la forma de la 1.0.1, la última que el portal aprobó
+(«Version passed, ready to publish», 23/10). La 1.0.2 agregó el icono PNG y cinco
+campos de listado; el portal la dejó en «Blocked by directory policy · Plugin not fully
+checked» con siete hallazgos nuevos frente a la 1.0.1. La 1.0.3 quita el PNG binario
+(el escáner no lo lee como código) y los campos `icon`, `documentationUrl`,
+`supportUrl` y `termsOfServiceUrl`; conserva `privacyPolicyUrl`, que el portal nombra
+como campo de listado válido. La licencia es MIT en texto plano (PR #1).
+Si el portal pide un icono, cargarlo en la ficha del portal, no en el repositorio.
 
 ## MCP connector
 
