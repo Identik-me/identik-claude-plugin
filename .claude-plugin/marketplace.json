@@ -1,14 +1,13 @@
 {
   "name": "identik",
   "owner": {
-    "name": "Identik",
-    "email": "contacto@identik.me"
+    "name": "Identik"
   },
   "plugins": [
     {
       "name": "identik",
       "source": "./",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Gestione documentos de Firma Digital y Firma Electrónica: consulte estados, prepare borradores desde plantillas y obtenga PDFs firmados y constancias."
     }
   ],
